@@ -1,15 +1,5 @@
 [
  {
-  "time": "2026-12-11T07:00:00Z",
-  "title": "GB GDP MoM",
-  "impact": "High"
- },
- {
-  "time": "2026-12-11T19:00:00Z",
-  "title": "US FOMC Member Waller Speech",
-  "impact": "Medium"
- },
- {
   "time": "2026-12-14T13:30:00Z",
   "title": "CA Common CPI YoY",
   "impact": "Medium"
