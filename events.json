@@ -1,11 +1,6 @@
 [
  {
   "time": "2026-12-14T13:30:00Z",
-  "title": "CA Common CPI YoY",
-  "impact": "Medium"
- },
- {
-  "time": "2026-12-14T13:30:00Z",
   "title": "CA Inflation MoM",
   "impact": "High"
  },
